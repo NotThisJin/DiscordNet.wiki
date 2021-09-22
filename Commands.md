@@ -24,7 +24,7 @@ So to construct the command we will be finding out what the user is saying and i
 ```cs
 public void PingPong(SocketMessage arg)
 {
-     if(arg.Content.StartsWith("!Ping))
+     if(arg.Content.StartsWith("!Ping"))
      {
      
      }
@@ -37,7 +37,7 @@ We need to add code for the bot to Pong us back so we will add some new code.
 ```cs
 public void PingPong(SocketMessage arg)
 {
-     if(arg.Content.StartsWith("!Ping))
+     if(arg.Content.StartsWith("!Ping"))
      {
          await arg.Channel.SendMessageAsync($"{arg.Author.Mention} Pong!")
      }
