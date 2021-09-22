@@ -3,7 +3,7 @@
 This is where we will start making commands for the bot!
 We will have a variety of commands that would work for normal users or only users with a certain role!
 
-# Ping Pong Command
+##  Ping Pong Command
 Ping Pong, very simple but that's a perfect place to start.
 
 We will store all of our commands in a new class so we don't clutter the Main Program.
