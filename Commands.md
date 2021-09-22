@@ -11,7 +11,7 @@ If you don't know how to create class you can right click the anywhere in the so
 
 Lets create our first command by making a new public void, called PingPong().
 
-```
+```cs
 public void PingPong()
 {
 
@@ -21,7 +21,7 @@ public void PingPong()
 In this case I won't be using the [Commands("PingPong")] because I personally haven't learned it.
 So to construct the command we will be finding out what the user is saying and if their msg starts with the command.
 
-```
+```cs
 public void PingPong(SocketMessage arg)
 {
      if(arg.Content.StartsWith("!Ping))
@@ -34,7 +34,7 @@ public void PingPong(SocketMessage arg)
 What we just added was **SocketMessage arg** and the command prompt.
 We need to add code for the bot to Pong us back so we will add some new code.
 
-```
+```cs
 public void PingPong(SocketMessage arg)
 {
      if(arg.Content.StartsWith("!Ping))
