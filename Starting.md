@@ -1,4 +1,4 @@
-## Start of Bot Creation
+# Start of Bot Creation
 
 So we would need to install the following stuff that are located in Nuget of Visual Studio(Assuming that's what you are using).
 
@@ -58,7 +58,7 @@ _client.Log += Log;
 
 Now that everything is ready for bot just run it and it should load.
 
-# Storing Commands
+##  Storing Commands
 We need to store the commands in another void in the main program that also links up to **MainAsync()**
 We will call this private void "_client_MessagedReceived"
 
@@ -80,7 +80,7 @@ public async Task MainAsync()
 
 
 
-# Full Code
+##  Full Code
 ```
 private DiscordSocketClient _client;
 private Commands _cmd;
