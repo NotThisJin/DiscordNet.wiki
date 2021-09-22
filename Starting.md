@@ -58,14 +58,40 @@ _client.Log += Log;
 
 Now that everything is ready for bot just run it and it should load.
 
-**Full Code**
+# Storing Commands
+We need to store the commands in another void in the main program that also links up to **MainAsync()**
+We will call this private void "_client_MessagedReceived"
+
 ```
+private async Task _client_MessageReceived(SocketMessage arg)
+{
+      // Code
+}
+```
+We need to also get the commands class so we will create another Variable above
+```
+private Commands _cmd;
+
+public async Task MainAsync()
+{
+      _client = new DiscordSocketClient();
+}
+```
+
+
+
+# Full Code
+```
+private DiscordSocketClient _client;
+private Commands _cmd;
+
 public static void Main(string[] args)
             => new Program().MainAsync().GetAwaiter().GetResult();
 
 public async Task MainAsync()
 {
       _client = new DiscordSocketClient();
+      _cmd = new Commands();
       _client.Log += Log;
       var token = "TOKEN";
       await _client.LoginAsync(TokenType.Bot, token);
