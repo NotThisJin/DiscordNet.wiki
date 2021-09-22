@@ -7,3 +7,6 @@ Original Git.
 
 Official Docs
 [Discord.Net Documents](https://docs.stillu.cc/index.html)
+
+Discord API Server
+[Discord Server](https://discord.gg/discord-api)
