@@ -1,2 +1,6 @@
 **Getting Started**
-* [Starting](Starting)
+* [Home](Home)
+* [Setup](Starting)
+
+**Documentation**
+* [Commands](Commands)
