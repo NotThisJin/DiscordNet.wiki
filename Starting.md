@@ -74,7 +74,8 @@ private Commands _cmd;
 
 public async Task MainAsync()
 {
-      _client = new DiscordSocketClient();
+      _cmd = new Commands();
+      _client.MessageReceived += _client_MessageReceived;
 }
 ```
 
@@ -93,6 +94,7 @@ public async Task MainAsync()
       _client = new DiscordSocketClient();
       _cmd = new Commands();
       _client.Log += Log;
+      _client.MessageReceived += _client_MessageReceived;
       var token = "TOKEN";
       await _client.LoginAsync(TokenType.Bot, token);
       await _client.StartAsync();
