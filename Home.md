@@ -8,5 +8,4 @@ Original Git.
 Official Docs
 [Discord.Net Documents](https://docs.stillu.cc/index.html)
 
-Discord API Server
 [![Discord](https://img.shields.io/badge/Discord-Discord%20API%20Server-blueviolet?logo=discord)](https://discord.gg/discord-api)
