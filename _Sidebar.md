@@ -4,3 +4,4 @@
 
 **Documentation**
 * [Commands](Commands)
+* [Hosting](Hosting)
